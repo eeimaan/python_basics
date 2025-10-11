@@ -1,0 +1,5 @@
+# Python standard library has no install requirement.
+# These are common tools for development and learning.
+
+jupyter        # for running notebooks in notebooks/
+ipykernel      # lets Jupyter use this virtualenv's kernel
